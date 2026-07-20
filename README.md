@@ -11,16 +11,13 @@ The platform brings together **75 AI tools across 15 categories**, making it eas
 
 Explore the live website here:
 
-👉 **[View Live AI Atlas](YOUR_GITHUB_PAGES_LINK)**
-
-Example:
-`https://yourusername.github.io/AI_world/`
+👉 **https://saveyagroup-cell.github.io/AI-World/**
 
 ## 💻 GitHub Repository
 
 View the source code and contribute to the project:
 
-👉 **[View GitHub Repository](YOUR_GITHUB_REPOSITORY_LINK)**
+👉 **https://github.com/saveyagroup-cell/AI-World.git**
 
 
 ## ✨ Features
