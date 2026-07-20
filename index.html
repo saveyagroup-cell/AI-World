@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Atlas — Discover the World of AI Tools</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">◈</span>
+      <span class="brand-text">AI Atlas</span>
+    </a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#tools">Tools</a>
+      <a href="#footer">About</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="toggle-icon" id="toggleIcon">☾</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="aurora">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+  <canvas id="atlasCanvas"></canvas>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <span class="eyebrow">135 tools charted across 15 territories</span>
+    <h1>Discover the World<br>of <span class="grad-text">AI Tools</span></h1>
+    <p class="hero-sub">One map. Every kind of AI — chat, code, image, voice, agents, and more — with what it does and where to find it.</p>
+
+    <div class="search-wrap">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="searchInput" placeholder="Search tools — try “video”, “Claude”, “image generator”…" autocomplete="off">
+      <kbd class="search-kbd">/</kbd>
+    </div>
+
+    <div class="trending" id="trendingChips"></div>
+  </div>
+  <div class="scroll-cue">Explore the map ↓</div>
+</header>
+
+<section class="section" id="categories">
+  <div class="section-head reveal">
+    <span class="section-eyebrow">01 — Territories</span>
+    <h2>Explore by Category</h2>
+    <p>Fifteen regions of the AI world. Pick one to zoom in, or browse the full atlas below.</p>
+  </div>
+  <div class="category-grid reveal" id="categoryGrid"></div>
+</section>
+
+<section class="section section-alt" id="tools">
+  <div class="section-head reveal">
+    <span class="section-eyebrow">02 — Full Atlas</span>
+    <h2>Every Tool, Filtered Your Way</h2>
+    <p>Narrow it down by category, pricing, or popularity — or just start typing above.</p>
+  </div>
+
+  <div class="filters" id="filters">
+    <div class="filter-group" id="categoryFilter">
+      <button class="chip chip-active" data-cat="all">All categories</button>
+    </div>
+    <div class="filter-group filter-group-right">
+      <button class="chip chip-active" data-pricing="all">Any price</button>
+      <button class="chip" data-pricing="free">🟢 Free</button>
+      <button class="chip" data-pricing="freemium">🟡 Freemium</button>
+      <button class="chip" data-pricing="paid">🔴 Paid</button>
+      <span class="filter-divider"></span>
+      <button class="chip" data-sort="popular">🔥 Popular</button>
+      <button class="chip" data-sort="new">✨ New</button>
+    </div>
+  </div>
+
+  <div class="results-bar">
+    <span id="resultsCount">75 tools</span>
+    <span id="activeCategoryLabel"></span>
+  </div>
+
+  <div class="tool-grid" id="toolGrid"></div>
+  <div class="empty-state" id="emptyState" hidden>
+    <span class="empty-mark">◌</span>
+    <p>No tools match that combination.</p>
+    <button class="chip" id="resetFilters">Reset filters</button>
+  </div>
+</section>
+
+<footer class="footer" id="footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand">
+      <span class="brand-mark">◈</span> <span class="brand-text">AI Atlas</span>
+      <p>A living map of the AI tool landscape — built so nobody has to wonder what's out there, or what it's for.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <a href="#" data-cat="chat">Chat AI</a>
+      <a href="#" data-cat="coding">Coding AI</a>
+      <a href="#" data-cat="image">Image AI</a>
+      <a href="#" data-cat="agents">AI Agents</a>
+      <a href="#" data-cat="rag">RAG & Databases</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="#home">Why AI Atlas</a>
+      <a href="#tools">Submit a tool</a>
+      <a href="#tools">Report an issue</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="mailto:hello@aiatlas.app">hello@aiatlas.app</a>
+      <a href="#">GitHub</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 AI Atlas. Charted with curiosity.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
