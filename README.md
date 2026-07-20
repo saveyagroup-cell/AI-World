@@ -4,6 +4,25 @@ AI Atlas is a modern and interactive web platform designed to help users discove
 
 The platform brings together **75 AI tools across 15 categories**, making it easier to find the right AI solution for chatting, coding, image generation, video creation, voice generation, data analysis, productivity, AI agents, and much more.
 
+
+## 🌐 Live Demo
+
+🚀 **AI Atlas is live on GitHub Pages!**
+
+Explore the live website here:
+
+👉 **[View Live AI Atlas](YOUR_GITHUB_PAGES_LINK)**
+
+Example:
+`https://yourusername.github.io/AI_world/`
+
+## 💻 GitHub Repository
+
+View the source code and contribute to the project:
+
+👉 **[View GitHub Repository](YOUR_GITHUB_REPOSITORY_LINK)**
+
+
 ## ✨ Features
 
 * 🔍 Search AI tools instantly
