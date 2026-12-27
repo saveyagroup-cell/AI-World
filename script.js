@@ -63,6 +63,7 @@ const TOOLS = [
   t("InVideo","invideo.io","video","Text-to-video editor with templates built for marketing teams.","freemium",{},"https://invideo.io"),
   t("Synthesys","synthesys.io","video","AI voiceover and avatar video studio for creators and businesses.","paid",{},"https://synthesys.io"),
   t("Descript","descript.com","video","Edits video and podcasts by editing a text transcript.","freemium",{popular:1},"https://descript.com"),
+  t("LobbyClip","lobbyclip.com","video","Turn two photos of friends, couples or pets into 1-15 second AI duo videos; paid per clip or prepaid packs.","paid",{},"https://www.lobbyclip.com/"),
 
   // Voice AI
   t("ElevenLabs","elevenlabs.io","voice","Realistic voice cloning, dubbing and text-to-speech.","freemium",{popular:1},"https://elevenlabs.io"),
